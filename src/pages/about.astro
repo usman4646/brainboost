@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+<Base title="About" description={`About ${site.name}: a free collection of original brain games and puzzles, each with hints and a full explanation.`} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'About' }]}>
+  <div class="prose-bb max-w-3xl">
+    <h1 class="text-4xl font-black text-violet-950">About {site.name}</h1>
+    <p>{site.name} is a free website of brain games and puzzles: hidden number and letter puzzles, logic puzzles, memory games, spot the difference and brain teasers.</p>
+    <h2>What makes the puzzles different</h2>
+    <ul>
+      <li><strong>Original content.</strong> Puzzles, number arrangements and explanations are written for this site, not copied from elsewhere.</li>
+      <li><strong>One clear answer.</strong> Every puzzle is checked so that exactly one option is correct.</li>
+      <li><strong>Explanations that teach.</strong> After you submit, you see the reasoning step by step.</li>
+      <li><strong>Private by default.</strong> There are no accounts. Your score is saved only in your own browser.</li>
+    </ul>
+    <h2>Who it is for</h2>
+    <p>Anyone who enjoys a short mental workout: students, commuters, parents, grandparents. Three levels (Easy, Medium and Hard) let you start gently and build up.</p>
+    <h2>Get in touch</h2>
+    <p>Found a mistake or have a suggestion? Visit the <a href="/contact/">contact page</a>.</p>
+  </div>
+</Base>

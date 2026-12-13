@@ -1,0 +1,74 @@
+{
+  "publishedDate": "2026-11-23",
+  "featured": true,
+  "id": "hl-001",
+  "title": "The Letter That Appears Once",
+  "slug": "the-letter-that-appears-once",
+  "category": "hidden-letter",
+  "difficulty": "easy",
+  "seoTitle": "The Letter That Appears Once: Easy Hidden Letter Puzzle",
+  "seoDescription": "A grid of round letters hides one that is slightly different. Find the letter that appears only once in this easy hidden letter puzzle.",
+  "intro": "Letters with similar shapes are harder to tell apart than digits. This grid uses a round letter as camouflage.",
+  "question": "Every cell holds the same letter except one. Which letter appears only once?",
+  "grid": [
+    [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    [
+      "O",
+      "O",
+      "O",
+      "O",
+      "Q",
+      "O"
+    ],
+    [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  ],
+  "options": [
+    "C",
+    "D",
+    "G",
+    "Q"
+  ],
+  "answer": "Q",
+  "hints": [
+    "Most cells are round. Look for the one with a small tail."
+  ],
+  "explanation": "Thirty-five cells contain the letter O. The remaining cell, in row 3, column 5, contains a Q, which is an O with a small tail at the bottom right. C, D and G never appear in the grid."
+}

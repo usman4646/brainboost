@@ -1,0 +1,99 @@
+{
+  "publishedDate": "2026-12-03",
+  "featured": false,
+  "id": "sd-002",
+  "title": "Five by Five Shapes",
+  "slug": "five-by-five-shapes",
+  "category": "spot-the-difference",
+  "difficulty": "medium",
+  "seoTitle": "Five by Five Shapes: Medium Spot the Difference",
+  "seoDescription": "Two 5 by 5 grids of shapes differ in a few cells. Count the differences carefully in this medium spot the difference puzzle.",
+  "intro": "A larger grid with four different shapes makes it easy to lose your place. Work in a steady order and do not skip rows.",
+  "question": "Picture B was made by changing some cells of Picture A. How many cells are different?",
+  "grid": [
+    [
+      "▲",
+      "■",
+      "▲",
+      "●",
+      "■"
+    ],
+    [
+      "★",
+      "■",
+      "▲",
+      "★",
+      "▲"
+    ],
+    [
+      "★",
+      "▲",
+      "▲",
+      "●",
+      "★"
+    ],
+    [
+      "▲",
+      "●",
+      "■",
+      "●",
+      "★"
+    ],
+    [
+      "●",
+      "■",
+      "▲",
+      "▲",
+      "▲"
+    ]
+  ],
+  "gridB": [
+    [
+      "▲",
+      "■",
+      "▲",
+      "●",
+      "■"
+    ],
+    [
+      "★",
+      "■",
+      "▲",
+      "★",
+      "●"
+    ],
+    [
+      "★",
+      "▲",
+      "■",
+      "●",
+      "★"
+    ],
+    [
+      "▲",
+      "●",
+      "■",
+      "●",
+      "★"
+    ],
+    [
+      "●",
+      "■",
+      "▲",
+      "●",
+      "▲"
+    ]
+  ],
+  "options": [
+    "4",
+    "2",
+    "5",
+    "3"
+  ],
+  "answer": "3",
+  "hints": [
+    "Cover everything except one row of each picture and compare just those two rows.",
+    "Rows with no differences are just as important as rows with them. Do not skip any."
+  ],
+  "explanation": "Comparing all 25 cells shows 3 differences, located at row 2, column 5; row 5, column 4; row 3, column 3. The remaining 22 cells are identical."
+}

@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import PuzzleCard from '../components/PuzzleCard.astro';
+import AdSlot from '../components/AdSlot.astro';
+import Icon from '../components/Icon.astro';
+import HeroTeaser from '../components/HeroTeaser';
+import DailyChallenge from '../components/DailyChallenge';
+import Search from '../components/Search';
+import { site } from '../config/site';
+import { categories, getCategory } from '../data/categories';
+import { getLatest, getPlayOrder, getPopular, puzzleUrl, categoryUrl } from '../lib/content';
+
+const [latest, popular, all] = await Promise.all([getLatest(6), getPopular(6), getPlayOrder()]);
+const daily = all.map((p) => ({ href: puzzleUrl(p), title: p.data.title, difficulty: p.data.difficulty, category: getCategory(p.data.category).short }));
+const counts = Object.fromEntries(categories.map((c) => [c.slug, all.filter((p) => p.data.category === c.slug).length]));
+---
+<Base title={`${site.name}: Free Brain Games, Logic Puzzles and Memory Games`} description={site.description}
+  jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: Astro.site!.href, description: site.description }]}>
+  <section class="grid items-center gap-8 lg:grid-cols-2">
+    <div>
+      <h1 class="text-4xl font-black leading-[1.05] tracking-tight text-violet-950 sm:text-6xl">Train your brain in five minutes a day.</h1>
+      <p class="mt-5 max-w-xl text-lg leading-relaxed text-slate-700">Free puzzles with hints, scoring and a full explanation after every answer. No sign-up, no downloads.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#daily" class="inline-flex min-h-12 items-center rounded-2xl bg-violet-700 px-7 py-3 text-lg font-extrabold text-white hover:bg-violet-800">Start today’s challenge</a>
+        <a href="/puzzles/" class="inline-flex min-h-12 items-center rounded-2xl border-2 border-violet-300 px-7 py-3 text-lg font-extrabold text-violet-900 hover:bg-violet-50">Browse all puzzles</a>
+      </div>
+    </div>
+    <HeroTeaser client:load />
+  </section>
+
+  <div id="daily" class="mt-14 scroll-mt-24"><DailyChallenge client:load items={daily} /></div>
+
+  <section class="mt-14" aria-labelledby="cats">
+    <h2 id="cats" class="text-3xl font-black">Pick a puzzle type</h2>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {categories.map((c) => (
+        <a href={categoryUrl(c.slug)} class={`group rounded-[1.75rem] bg-gradient-to-br ${c.gradient} p-6 text-white`}>
+          <span class="grid h-12 w-12 place-items-center rounded-2xl bg-white/20"><Icon name={c.icon} class="h-7 w-7" /></span>
+          <span class="mt-4 block text-xl font-black">{c.name}</span>
+          <span class="mt-1 block text-white/90">{c.summary}</span>
+          <span class="mt-3 block text-sm font-bold underline underline-offset-4">{counts[c.slug]} puzzles</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <div id="search" class="mt-14 scroll-mt-24"><Search client:idle /></div>
+
+  <AdSlot slot={site.adsense.slots.home} />
+
+  <section class="mt-10" aria-labelledby="latest">
+    <h2 id="latest" class="text-3xl font-black">Latest challenges</h2>
+    <div class="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">{latest.map((p) => <PuzzleCard puzzle={p} />)}</div>
+  </section>
+
+  <section class="mt-14" aria-labelledby="popular">
+    <h2 id="popular" class="text-3xl font-black">Popular challenges</h2>
+    <p class="mt-2 text-slate-700">Editor’s picks: one good starting point from each puzzle type.</p>
+    <div class="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">{popular.map((p) => <PuzzleCard puzzle={p} />)}</div>
+  </section>
+
+  <section class="prose-bb mt-16 max-w-3xl">
+    <h2>Why short, regular puzzles work</h2>
+    <p>Brain games are not magic, but they are a pleasant way to practice skills you use every day: paying attention, holding information in mind and reasoning step by step. Short sessions that you actually enjoy beat long ones that you skip.</p>
+    <p>Every {site.name} puzzle is written for this site and has exactly one correct answer. After you submit, a plain-language explanation shows the method, so you improve at the next puzzle and not only on this one. Start at Easy, and move to Medium and Hard when the explanations feel obvious.</p>
+  </section>
+</Base>

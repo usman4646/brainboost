@@ -1,0 +1,125 @@
+{
+  "publishedDate": "2026-12-04",
+  "featured": false,
+  "id": "sd-003",
+  "title": "Filled or Hollow",
+  "slug": "filled-or-hollow",
+  "category": "spot-the-difference",
+  "difficulty": "hard",
+  "seoTitle": "Filled or Hollow: Hard Spot the Difference Puzzle",
+  "seoDescription": "In these 6 by 6 grids, differences are shapes that switch between filled and hollow. Count them all in this hard visual comparison puzzle.",
+  "intro": "Every difference here is subtle: a shape that has swapped between solid and outline. Careful, methodical scanning is the only reliable approach.",
+  "question": "In Picture B, some shapes were switched between filled and hollow compared with Picture A. How many cells are different?",
+  "grid": [
+    [
+      "■",
+      "□",
+      "□",
+      "▲",
+      "■",
+      "■"
+    ],
+    [
+      "■",
+      "●",
+      "■",
+      "□",
+      "○",
+      "■"
+    ],
+    [
+      "△",
+      "■",
+      "▲",
+      "■",
+      "●",
+      "●"
+    ],
+    [
+      "△",
+      "▲",
+      "□",
+      "□",
+      "○",
+      "○"
+    ],
+    [
+      "■",
+      "□",
+      "□",
+      "▲",
+      "●",
+      "△"
+    ],
+    [
+      "○",
+      "○",
+      "■",
+      "●",
+      "○",
+      "▲"
+    ]
+  ],
+  "gridB": [
+    [
+      "■",
+      "■",
+      "□",
+      "▲",
+      "■",
+      "■"
+    ],
+    [
+      "■",
+      "●",
+      "□",
+      "□",
+      "○",
+      "■"
+    ],
+    [
+      "△",
+      "■",
+      "▲",
+      "■",
+      "●",
+      "●"
+    ],
+    [
+      "△",
+      "▲",
+      "□",
+      "□",
+      "○",
+      "○"
+    ],
+    [
+      "■",
+      "□",
+      "□",
+      "▲",
+      "○",
+      "△"
+    ],
+    [
+      "●",
+      "○",
+      "■",
+      "●",
+      "●",
+      "▲"
+    ]
+  ],
+  "options": [
+    "4",
+    "6",
+    "5",
+    "7"
+  ],
+  "answer": "5",
+  "hints": [
+    "Compare one row at a time and write down how many differences each row has.",
+    "Check that your row totals add up, then scan once more for a missed cell."
+  ],
+  "explanation": "Exactly 5 cells changed between filled and hollow versions, at row 1, column 2; row 2, column 3; row 6, column 5; row 6, column 1; row 5, column 5. Because no cell changed to a different shape, only the fill, you have to compare the outline style as well as the shape."
+}

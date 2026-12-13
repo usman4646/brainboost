@@ -1,0 +1,77 @@
+{
+  "publishedDate": "2026-12-02",
+  "featured": true,
+  "id": "sd-001",
+  "title": "Two Small Grids",
+  "slug": "two-small-grids",
+  "category": "spot-the-difference",
+  "difficulty": "easy",
+  "seoTitle": "Two Small Grids: Easy Spot the Difference Puzzle",
+  "seoDescription": "Compare two 4 by 4 grids of shapes and count how many cells are different. A free, easy spot the difference game for beginners.",
+  "intro": "Spot the difference games sharpen visual comparison. Compare the grids cell by cell rather than all at once.",
+  "question": "Picture B was made by changing some cells of Picture A. How many cells are different?",
+  "grid": [
+    [
+      "▲",
+      "■",
+      "●",
+      "●"
+    ],
+    [
+      "■",
+      "■",
+      "▲",
+      "■"
+    ],
+    [
+      "▲",
+      "■",
+      "■",
+      "●"
+    ],
+    [
+      "■",
+      "●",
+      "●",
+      "■"
+    ]
+  ],
+  "gridB": [
+    [
+      "●",
+      "■",
+      "●",
+      "●"
+    ],
+    [
+      "■",
+      "■",
+      "▲",
+      "■"
+    ],
+    [
+      "▲",
+      "■",
+      "■",
+      "■"
+    ],
+    [
+      "■",
+      "●",
+      "●",
+      "■"
+    ]
+  ],
+  "options": [
+    "1",
+    "3",
+    "4",
+    "2"
+  ],
+  "answer": "2",
+  "hints": [
+    "Compare the grids one row at a time, starting at the top.",
+    "Compare row 1 of A with row 1 of B before moving on, and keep a running count."
+  ],
+  "explanation": "Comparing the grids cell by cell shows exactly 2 differences, in row 1, column 1 and row 3, column 4. Every other cell matches. Comparing row by row is more reliable than looking at both pictures as a whole."
+}

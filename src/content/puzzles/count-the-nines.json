@@ -1,0 +1,107 @@
+{
+  "publishedDate": "2026-11-22",
+  "featured": false,
+  "id": "hn-003",
+  "title": "Count the Nines",
+  "slug": "count-the-nines",
+  "category": "hidden-number",
+  "difficulty": "hard",
+  "seoTitle": "Count the Nines: Hard Hidden Number Puzzle",
+  "seoDescription": "Sixes and nines look almost alike. Count exactly how many nines are hiding in this 8 by 8 grid in this hard visual attention puzzle.",
+  "intro": "Counting puzzles reward a calm, systematic method. Because 6 and 9 are mirror-like shapes, rushing leads to mistakes.",
+  "question": "This 8 by 8 grid is mostly 6s with some 9s mixed in. How many 9s are there?",
+  "grid": [
+    [
+      "6",
+      "6",
+      "6",
+      "6",
+      "9",
+      "6",
+      "6",
+      "6"
+    ],
+    [
+      "9",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6"
+    ],
+    [
+      "9",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "9"
+    ],
+    [
+      "6",
+      "6",
+      "9",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6"
+    ],
+    [
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6"
+    ],
+    [
+      "6",
+      "6",
+      "6",
+      "9",
+      "6",
+      "6",
+      "6",
+      "6"
+    ],
+    [
+      "9",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6"
+    ],
+    [
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "9",
+      "6",
+      "6"
+    ]
+  ],
+  "options": [
+    "7",
+    "9",
+    "10",
+    "8"
+  ],
+  "answer": "8",
+  "hints": [
+    "Do not count the whole grid in one pass. Count each row separately and write the numbers down.",
+    "Add the row counts together at the end. Several rows have no nines at all."
+  ],
+  "explanation": "Counting row by row gives 1 + 1 + 2 + 1 + 0 + 1 + 1 + 1 = 8 nines in the 64 cells. Splitting the grid into rows keeps the 6s and 9s from blending together and makes a double count very unlikely."
+}

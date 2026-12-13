@@ -1,0 +1,18 @@
+---
+import Icon from './Icon.astro';
+import { getCategory } from '../data/categories';
+import { puzzleUrl, type Puzzle } from '../lib/content';
+const { puzzle } = Astro.props as { puzzle: Puzzle };
+const cat = getCategory(puzzle.data.category);
+const tone = { easy: 'bg-emerald-100 text-emerald-900', medium: 'bg-amber-100 text-amber-900', hard: 'bg-rose-100 text-rose-900' }[puzzle.data.difficulty];
+---
+<a href={puzzleUrl(puzzle)} class="group flex h-full gap-4 rounded-3xl border border-violet-100 bg-white p-4 shadow-sm transition-colors hover:border-violet-400">
+  <span class={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-gradient-to-br ${cat.gradient} text-white`}><Icon name={cat.icon} /></span>
+  <span class="min-w-0">
+    <span class="block text-lg font-extrabold leading-snug group-hover:text-violet-800">{puzzle.data.title}</span>
+    <span class="mt-1 flex flex-wrap items-center gap-2 text-sm text-slate-600">
+      <span class={`rounded-full px-2.5 py-0.5 text-xs font-bold capitalize ${tone}`}>{puzzle.data.difficulty}</span>
+      <span>{cat.short}</span>
+    </span>
+  </span>
+</a>

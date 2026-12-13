@@ -1,0 +1,19 @@
+---
+// Responsive ad container. Renders NOTHING in production until AdSense is configured
+// (so there is no empty gap and no fake ads). Never place inside the puzzle area.
+import { site } from '../config/site';
+const { slot = '' } = Astro.props as { slot?: string };
+const live = site.adsense.enabled && !!slot;
+const preview = import.meta.env.DEV && site.adsense.showPlaceholdersInDev;
+---
+{(live || preview) && (
+  <aside aria-label="Advertisement" class="mx-auto my-10 w-full max-w-3xl text-center">
+    <p class="mb-1 text-xs text-slate-500">Advertisement</p>
+    <div class="min-h-[100px] overflow-hidden rounded-2xl sm:min-h-[90px]">
+      {live
+        ? <ins class="adsbygoogle" style="display:block" data-ad-client={site.adsense.clientId} data-ad-slot={slot} data-ad-format="auto" data-full-width-responsive="true"></ins>
+        : <div class="grid min-h-[100px] place-items-center rounded-2xl border-2 border-dashed border-violet-300 text-sm text-violet-700 sm:min-h-[90px]">Ad placeholder (visible in development only)</div>}
+    </div>
+    {live && <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>}
+  </aside>
+)}

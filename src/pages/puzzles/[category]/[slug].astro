@@ -1,0 +1,51 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PuzzleGame from '../../../components/PuzzleGame';
+import PuzzleCard from '../../../components/PuzzleCard.astro';
+import AdSlot from '../../../components/AdSlot.astro';
+import { site } from '../../../config/site';
+import { getCategory } from '../../../data/categories';
+import { getPlayOrder, puzzleUrl, categoryUrl } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const all = await getPlayOrder();
+  return all.map((p, i) => ({
+    params: { category: p.data.category, slug: p.data.slug },
+    props: { puzzle: p, next: all[(i + 1) % all.length], related: all.filter((r) => r.id !== p.id && r.data.category === p.data.category).slice(0, 2).concat(all.filter((r) => r.id !== p.id && r.data.category !== p.data.category && r.data.difficulty === p.data.difficulty).slice(0, 2)) },
+  }));
+}
+const { puzzle, next, related } = Astro.props;
+const d = puzzle.data;
+const cat = getCategory(d.category);
+const game = { id: d.id, title: d.title, difficulty: d.difficulty, question: d.question, sequence: d.sequence, grid: d.grid, gridB: d.gridB, memorize: d.memorize, svg: d.svg, image: d.image, imageAlt: d.imageAlt, options: d.options, answer: d.answer, hints: d.hints, explanation: d.explanation };
+const date = d.publishedDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+<Base title={d.seoTitle} description={d.seoDescription} breadcrumbs={[{ name: 'Home', href: '/' }, { name: cat.name, href: categoryUrl(cat.slug) }, { name: d.title }]}>
+  <article class="mx-auto max-w-3xl">
+    <header>
+      <h1 class="text-3xl font-black leading-tight text-violet-950 sm:text-5xl">{d.title}</h1>
+      <p class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-slate-700">
+        <span class="font-extrabold capitalize">{d.difficulty}</span>
+        <a class="font-semibold text-violet-800 underline underline-offset-4" href={categoryUrl(cat.slug)}>{cat.name}</a>
+        <time datetime={d.publishedDate.toISOString().slice(0, 10)}>Published {date}</time>
+      </p>
+      <p class="mt-5 text-lg leading-relaxed text-slate-800">{d.intro}</p>
+    </header>
+
+    <div class="mt-8"><PuzzleGame client:load puzzle={game} nextHref={puzzleUrl(next)} nextLabel={next.data.title} categoryHref={categoryUrl(cat.slug)} /></div>
+    <noscript><p class="mt-6 rounded-2xl bg-amber-50 p-4 text-amber-950">This puzzle needs JavaScript to play. Answer: <strong>{d.answer}</strong>. {d.explanation}</p></noscript>
+
+    <AdSlot slot={site.adsense.slots.puzzle} />
+
+    <section class="prose-bb">
+      <h2>How to approach {cat.short.toLowerCase()} puzzles</h2>
+      <p>{cat.about}</p>
+      <ul>{cat.tips.map((t) => <li>{t}</li>)}</ul>
+    </section>
+
+    <section class="mt-10" aria-labelledby="more">
+      <h2 id="more" class="text-2xl font-black">More puzzles to try</h2>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">{related.map((r) => <PuzzleCard puzzle={r} />)}</div>
+    </section>
+  </article>
+</Base>

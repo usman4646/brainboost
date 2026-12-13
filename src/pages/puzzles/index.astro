@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import PuzzleCard from '../../components/PuzzleCard.astro';
+import { categories } from '../../data/categories';
+import { getPlayOrder, categoryUrl } from '../../lib/content';
+const all = await getPlayOrder();
+---
+<Base title="All Brain Games and Puzzles" description="Browse every free BrainBoost puzzle: hidden numbers and letters, logic, memory, spot the difference and brain teasers, from easy to hard."
+  breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'All puzzles' }]}>
+  <h1 class="text-4xl font-black text-violet-950">All puzzles</h1>
+  <p class="mt-3 max-w-2xl text-lg text-slate-700">{all.length} original puzzles in {categories.length} categories. Each one has hints and a full explanation.</p>
+  {categories.map((c) => (
+    <section class="mt-10" aria-labelledby={`c-${c.slug}`}>
+      <h2 id={`c-${c.slug}`} class="text-2xl font-black"><a class="hover:text-violet-700" href={categoryUrl(c.slug)}>{c.name}</a></h2>
+      <div class="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">{all.filter((p) => p.data.category === c.slug).map((p) => <PuzzleCard puzzle={p} />)}</div>
+    </section>
+  ))}
+</Base>

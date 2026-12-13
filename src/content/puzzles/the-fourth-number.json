@@ -1,0 +1,36 @@
+{
+  "publishedDate": "2026-11-30",
+  "featured": false,
+  "id": "mem-002",
+  "title": "The Fourth Number",
+  "slug": "the-fourth-number",
+  "category": "memory",
+  "difficulty": "medium",
+  "seoTitle": "The Fourth Number: Medium Number Memory Game",
+  "seoDescription": "Memorize a row of six digits in seven seconds, then recall which digit was in a specific position. A free working memory challenge.",
+  "intro": "Remembering a digit string is not enough here. You must also remember where each digit stood in the order.",
+  "question": "What was the 4th number in the row you just saw?",
+  "memorize": {
+    "items": [
+      "7",
+      "2",
+      "9",
+      "4",
+      "1",
+      "6"
+    ],
+    "seconds": 7
+  },
+  "options": [
+    "9",
+    "1",
+    "2",
+    "4"
+  ],
+  "answer": "4",
+  "hints": [
+    "Try splitting the six digits into two groups of three.",
+    "Say the digits out loud in your head, in order, as you read them."
+  ],
+  "explanation": "The row was 7, 2, 9, 4, 1, 6. Counting from the left, the first number is 7, the second is 2, the third is 9 and the fourth is 4. Grouping digits into chunks of two or three is a proven way to hold more of them in memory."
+}

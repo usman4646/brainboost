@@ -1,0 +1,36 @@
+{
+  "publishedDate": "2026-12-01",
+  "featured": false,
+  "id": "mem-003",
+  "title": "Name and Number Pairs",
+  "slug": "name-and-number-pairs",
+  "category": "memory",
+  "difficulty": "hard",
+  "seoTitle": "Name and Number Pairs: Hard Memory Game",
+  "seoDescription": "Memorize six word and number pairs in ten seconds, then recall which number belonged to one word. A hard associative memory game.",
+  "intro": "Pair memory is harder than list memory because you must remember the link between two things. Create a vivid image for each pair.",
+  "question": "Which number was paired with Maple?",
+  "memorize": {
+    "items": [
+      "Tiger 9",
+      "Falcon 4",
+      "Maple 7",
+      "Comet 2",
+      "Pearl 5",
+      "Anchor 8"
+    ],
+    "seconds": 10
+  },
+  "options": [
+    "4",
+    "5",
+    "8",
+    "7"
+  ],
+  "answer": "7",
+  "hints": [
+    "Turn each pair into a picture, such as a falcon sitting on four coins.",
+    "Do not try to memorize all six equally. Use a story to connect them."
+  ],
+  "explanation": "The pairs were Tiger 9, Falcon 4, Maple 7, Comet 2, Pearl 5 and Anchor 8. Maple was paired with 7. The other options were real numbers from the list, but they belonged to Falcon, Pearl and Anchor, which is what makes pair recall tricky."
+}

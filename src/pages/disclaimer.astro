@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+<Base title="Disclaimer" description={`${site.name} disclaimer: puzzles are for entertainment and are not medical advice or a treatment for any condition.`} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'Disclaimer' }]}>
+  <div class="prose-bb max-w-3xl">
+    <h1 class="text-4xl font-black text-violet-950">Disclaimer</h1>
+    <p>Last updated: {site.legalUpdated}</p>
+    <h2>Entertainment and education only</h2>
+    <p>{site.name} provides puzzles and brain games for entertainment and general education. They are not a medical device and are not intended to diagnose, treat, cure or prevent any condition, including memory loss or cognitive decline.</p>
+    <h2>No promise of results</h2>
+    <p>We do not claim that playing these puzzles will raise intelligence or improve any particular skill. If you have concerns about your memory or thinking, please speak to a qualified health professional.</p>
+    <h2>Accuracy</h2>
+    <p>We work hard to make every puzzle correct and unambiguous. If you believe you have found a mistake, please <a href="/contact/">tell us</a>.</p>
+  </div>
+</Base>

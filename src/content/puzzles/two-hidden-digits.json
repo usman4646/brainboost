@@ -1,0 +1,90 @@
+{
+  "publishedDate": "2026-11-21",
+  "featured": false,
+  "id": "hn-002",
+  "title": "Two Hidden Digits",
+  "slug": "two-hidden-digits",
+  "category": "hidden-number",
+  "difficulty": "medium",
+  "seoTitle": "Two Hidden Digits: Medium Hidden Number Puzzle",
+  "seoDescription": "Two digits are hiding in a grid of sevens. Find them, read them from top to bottom and enter the two-digit number they form.",
+  "intro": "This puzzle adds an ordering rule to the search. You must find every odd cell and then combine them correctly, which exercises both attention and working memory.",
+  "question": "A grid of 7s hides two different digits. Read the hidden digits from the top of the grid to the bottom. What two-digit number do they make?",
+  "grid": [
+    [
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7"
+    ],
+    [
+      "7",
+      "7",
+      "7",
+      "7",
+      "4",
+      "7",
+      "7"
+    ],
+    [
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7"
+    ],
+    [
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7"
+    ],
+    [
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7"
+    ],
+    [
+      "7",
+      "7",
+      "1",
+      "7",
+      "7",
+      "7",
+      "7"
+    ],
+    [
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7"
+    ]
+  ],
+  "options": [
+    "14",
+    "47",
+    "41",
+    "71"
+  ],
+  "answer": "41",
+  "hints": [
+    "Ignore the 7s completely. Only two cells are different.",
+    "The higher digit in the grid is the first digit of your number."
+  ],
+  "explanation": "Every cell is a 7 except two. A 4 sits in row 2 and a 1 sits in row 6. Reading from top to bottom, the 4 comes first and the 1 comes second, so the hidden number is 41. The number 14 uses the right digits in the wrong order, and 47 and 71 mix in the background digit 7."
+}

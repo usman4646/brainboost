@@ -1,0 +1,32 @@
+{
+  "publishedDate": "2026-11-26",
+  "featured": false,
+  "id": "lg-001",
+  "title": "Doubling Numbers",
+  "slug": "doubling-numbers",
+  "category": "logic",
+  "difficulty": "easy",
+  "seoTitle": "Doubling Numbers: Easy Number Sequence Puzzle",
+  "seoDescription": "Find the pattern in 3, 6, 12, 24 and work out the next number. A free beginner logic puzzle with hints and a full explanation.",
+  "intro": "Number sequences are the classic logic warm-up. Ask how each term relates to the one before it.",
+  "question": "What number comes next in this sequence?",
+  "sequence": [
+    "3",
+    "6",
+    "12",
+    "24",
+    "?"
+  ],
+  "options": [
+    "36",
+    "44",
+    "48",
+    "52"
+  ],
+  "answer": "48",
+  "hints": [
+    "Compare each number with the one before it.",
+    "Try multiplying instead of adding."
+  ],
+  "explanation": "Each number is double the previous one: 3 × 2 = 6, 6 × 2 = 12, 12 × 2 = 24, so 24 × 2 = 48. The same answer appears if you notice that each step adds the previous term to itself (24 + 24). Options like 36 or 52 do not fit any consistent rule."
+}

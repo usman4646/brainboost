@@ -1,0 +1,35 @@
+{
+  "publishedDate": "2026-11-29",
+  "featured": true,
+  "id": "mem-001",
+  "title": "Five Words, One Missing",
+  "slug": "five-words-one-missing",
+  "category": "memory",
+  "difficulty": "easy",
+  "seoTitle": "Five Words, One Missing: Easy Memory Game",
+  "seoDescription": "Memorize five words for six seconds, then pick the word that was not in the list. A quick, free short-term memory game for all ages.",
+  "intro": "This memory game shows you five words for a short time. Try linking the words into a tiny story to make them stick.",
+  "question": "Which of these words was NOT in the list you just saw?",
+  "memorize": {
+    "items": [
+      "Apple",
+      "River",
+      "Candle",
+      "Mirror",
+      "Bridge"
+    ],
+    "seconds": 6
+  },
+  "options": [
+    "River",
+    "Mirror",
+    "Garden",
+    "Bridge"
+  ],
+  "answer": "Garden",
+  "hints": [
+    "Before the words disappear, picture each one as an object in a single room.",
+    "Three of the options are objects you could easily picture together. Which one never appeared?"
+  ],
+  "explanation": "The five words shown were Apple, River, Candle, Mirror and Bridge. River, Mirror and Bridge were all in the list, but Garden was not, so Garden is the answer. Chaining words into a mental picture, such as an apple floating down a river past a candle, is a simple memory technique."
+}

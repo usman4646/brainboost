@@ -1,0 +1,75 @@
+{
+  "publishedDate": "2026-11-20",
+  "featured": true,
+  "id": "hn-001",
+  "title": "Find the Odd Digit",
+  "slug": "find-the-odd-digit",
+  "category": "hidden-number",
+  "difficulty": "easy",
+  "seoTitle": "Find the Odd Digit: Easy Hidden Number Puzzle",
+  "seoDescription": "Scan a 6 by 6 grid of digits and spot the one number that does not belong. A quick, free visual puzzle to warm up your attention.",
+  "intro": "Visual search puzzles train the brain to ignore noise and notice small differences. This warm-up grid hides a single digit that does not match the rest.",
+  "question": "One digit in this grid is different from all the others. Which digit is it?",
+  "grid": [
+    [
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8"
+    ],
+    [
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8"
+    ],
+    [
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8"
+    ],
+    [
+      "8",
+      "8",
+      "3",
+      "8",
+      "8",
+      "8"
+    ],
+    [
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8"
+    ],
+    [
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8"
+    ]
+  ],
+  "options": [
+    "5",
+    "3",
+    "6",
+    "9"
+  ],
+  "answer": "3",
+  "hints": [
+    "Most of the grid is filled with one repeated digit. Look for the cell that breaks the pattern.",
+    "Scan one row at a time instead of the whole grid at once."
+  ],
+  "explanation": "The grid contains 36 cells. Thirty-five of them show the digit 8, and exactly one shows the digit 3, in row 4, column 3. The other options (5, 6 and 9) never appear anywhere in the grid, so 3 is the only possible answer."
+}

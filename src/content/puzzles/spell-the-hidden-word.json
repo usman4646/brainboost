@@ -1,0 +1,75 @@
+{
+  "publishedDate": "2026-11-24",
+  "featured": false,
+  "id": "hl-002",
+  "title": "Spell the Hidden Word",
+  "slug": "spell-the-hidden-word",
+  "category": "hidden-letter",
+  "difficulty": "medium",
+  "seoTitle": "Spell the Hidden Word: Medium Hidden Letter Puzzle",
+  "seoDescription": "Three letters are hiding among the Xs. Read them in order, left to right and top to bottom, to reveal the three-letter word.",
+  "intro": "Here the order of discovery matters. Reading the grid the way you read a page is the key to the right word.",
+  "question": "Three cells hold letters other than X. Reading left to right, row by row from the top, they spell a three-letter word. What is the word?",
+  "grid": [
+    [
+      "X",
+      "X",
+      "X",
+      "X",
+      "X",
+      "X"
+    ],
+    [
+      "X",
+      "X",
+      "X",
+      "O",
+      "X",
+      "X"
+    ],
+    [
+      "X",
+      "X",
+      "X",
+      "X",
+      "X",
+      "X"
+    ],
+    [
+      "X",
+      "W",
+      "X",
+      "X",
+      "X",
+      "X"
+    ],
+    [
+      "X",
+      "X",
+      "X",
+      "X",
+      "L",
+      "X"
+    ],
+    [
+      "X",
+      "X",
+      "X",
+      "X",
+      "X",
+      "X"
+    ]
+  ],
+  "options": [
+    "COW",
+    "LOW",
+    "OWL",
+    "OWN"
+  ],
+  "answer": "OWL",
+  "hints": [
+    "Find the three letters first, then worry about their order.",
+    "Read the grid like a book: top row first, and left to right inside each row."
+  ],
+  "explanation": "The three odd letters are O in row 2, W in row 4 and L in row 5. Reading like a page, the order is O, then W, then L, which spells OWL. LOW uses the same letters in a different order, while COW and OWN need letters that are not in the grid."
+}

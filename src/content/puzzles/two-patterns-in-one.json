@@ -1,0 +1,36 @@
+{
+  "publishedDate": "2026-11-28",
+  "featured": false,
+  "id": "lg-003",
+  "title": "Two Patterns in One",
+  "slug": "two-patterns-in-one",
+  "category": "logic",
+  "difficulty": "hard",
+  "seoTitle": "Two Patterns in One: Hard Number Sequence Puzzle",
+  "seoDescription": "A sequence hides two interleaved patterns, one rising and one falling. Separate them to find the ninth number in this hard logic puzzle.",
+  "intro": "When a sequence zigzags, it often contains two separate sequences woven together. Splitting them apart makes each one simple.",
+  "question": "What number comes next?",
+  "sequence": [
+    "4",
+    "9",
+    "8",
+    "7",
+    "12",
+    "5",
+    "16",
+    "3",
+    "?"
+  ],
+  "options": [
+    "18",
+    "19",
+    "24",
+    "20"
+  ],
+  "answer": "20",
+  "hints": [
+    "The numbers do not follow one rule. Look at every second number separately.",
+    "Positions 1, 3, 5, 7 form one pattern. Positions 2, 4, 6, 8 form another. Which pattern owns position 9?"
+  ],
+  "explanation": "Take the numbers in odd positions: 4, 8, 12, 16. They rise by 4 each time. The numbers in even positions are 9, 7, 5, 3, falling by 2 each time. The ninth position is odd, so it continues the first pattern: 16 + 4 = 20."
+}

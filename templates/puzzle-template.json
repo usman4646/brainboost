@@ -1,0 +1,18 @@
+{
+  "id": "lg-100",
+  "title": "Your Puzzle Title",
+  "slug": "your-puzzle-title",
+  "category": "logic",
+  "difficulty": "easy",
+  "publishedDate": "2026-12-20",
+  "featured": false,
+  "seoTitle": "Your Puzzle Title: Easy Logic Puzzle (max 70 characters)",
+  "seoDescription": "One or two sentences, 50 to 160 characters, describing the puzzle without giving away the answer.",
+  "intro": "Two or three sentences of spoiler-free introduction. This text appears above the puzzle and helps search engines understand the page.",
+  "question": "The question the player must answer.",
+  "sequence": ["2", "4", "6", "?"],
+  "options": ["7", "8", "9", "10"],
+  "answer": "8",
+  "hints": ["A gentle first hint.", "A stronger second hint (never state the answer)."],
+  "explanation": "Explain step by step why the answer is correct and why the other options are wrong."
+}

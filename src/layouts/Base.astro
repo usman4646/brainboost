@@ -1,0 +1,99 @@
+---
+import '../styles/global.css';
+import Logo from '../components/Logo.astro';
+import { site } from '../config/site';
+import { categories } from '../data/categories';
+
+interface Props { title: string; description: string; breadcrumbs?: { name: string; href?: string }[]; noindex?: boolean; jsonLd?: object[]; }
+const { title, description, breadcrumbs = [], noindex = false, jsonLd = [] } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const fullTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
+const og = new URL(site.ogImage, Astro.site).href;
+const crumbLd = breadcrumbs.length > 1 ? {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: breadcrumbs.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, item: new URL(b.href ?? Astro.url.pathname, Astro.site).href })),
+} : null;
+const ld = [...jsonLd, ...(crumbLd ? [crumbLd] : [])];
+const footerLinks = [['About', '/about/'], ['Contact', '/contact/'], ['Privacy Policy', '/privacy/'], ['Terms', '/terms/'], ['Disclaimer', '/disclaimer/']];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta name="theme-color" content="#6d28d9" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {ld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
+    {site.adsense.enabled && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsense.clientId}`} crossorigin="anonymous"></script>}
+  </head>
+  <body class="min-h-screen antialiased">
+    <a href="#main" class="sr-only z-50 rounded-lg bg-white px-4 py-2 font-bold focus:not-sr-only focus:fixed focus:left-3 focus:top-3">Skip to content</a>
+    <header class="sticky top-0 z-40 border-b border-violet-100 bg-white/95 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+        <a href="/" class="flex items-center gap-2.5 text-xl font-black tracking-tight text-violet-950"><Logo /><span>Brain<span class="text-violet-600">Boost</span></span></a>
+        <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+          {categories.map((c) => <a href={`/puzzles/${c.slug}/`} class="rounded-full px-3 py-2 text-sm font-bold text-slate-700 hover:bg-violet-50 hover:text-violet-800">{c.short}</a>)}
+          <a href="/#search" class="rounded-full px-3 py-2 text-sm font-bold text-slate-700 hover:bg-violet-50 hover:text-violet-800">Search</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <a href="/puzzles/" id="bb-score" class="rounded-full bg-violet-100 px-3 py-1.5 text-sm font-extrabold text-violet-900" title="Your saved score on this device">0 pts</a>
+          <details class="relative lg:hidden">
+            <summary class="grid h-11 w-11 cursor-pointer list-none place-items-center rounded-xl bg-violet-700 text-white [&::-webkit-details-marker]:hidden" aria-label="Open menu">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </summary>
+            <nav aria-label="Mobile" class="absolute right-0 mt-2 w-64 rounded-2xl border border-violet-100 bg-white p-2 shadow-xl">
+              <a href="/" class="block rounded-xl px-4 py-3 font-bold hover:bg-violet-50">Home</a>
+              <a href="/puzzles/" class="block rounded-xl px-4 py-3 font-bold hover:bg-violet-50">All puzzles</a>
+              {categories.map((c) => <a href={`/puzzles/${c.slug}/`} class="block rounded-xl px-4 py-3 font-semibold hover:bg-violet-50">{c.name}</a>)}
+              <a href="/#search" class="block rounded-xl px-4 py-3 font-bold hover:bg-violet-50">Search</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="mx-auto max-w-6xl px-4 py-8 sm:py-10">
+      {breadcrumbs.length > 1 && (
+        <nav aria-label="Breadcrumb" class="mb-5 text-sm text-slate-600">
+          <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+            {breadcrumbs.map((it, i) => (
+              <li class="flex items-center gap-2">
+                {it.href && i < breadcrumbs.length - 1 ? <a href={it.href} class="font-medium text-violet-800 underline-offset-4 hover:underline">{it.name}</a> : <span aria-current="page" class="font-semibold text-slate-800">{it.name}</span>}
+                {i < breadcrumbs.length - 1 && <span aria-hidden="true" class="text-slate-400">/</span>}
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )}
+      <slot />
+    </main>
+    <footer class="mt-12 border-t border-violet-100 bg-white">
+      <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-3">
+        <div>
+          <p class="flex items-center gap-2 text-lg font-black"><Logo size={28} />{site.name}</p>
+          <p class="mt-3 max-w-xs text-sm leading-relaxed text-slate-600">{site.tagline}. Every puzzle is original and comes with a full explanation.</p>
+        </div>
+        <nav aria-label="Puzzle categories"><p class="font-extrabold">Puzzles</p>
+          <ul class="mt-3 space-y-2 text-sm">{categories.map((c) => <li><a class="text-slate-700 hover:text-violet-800 hover:underline" href={`/puzzles/${c.slug}/`}>{c.name}</a></li>)}</ul></nav>
+        <nav aria-label="Site information"><p class="font-extrabold">{site.name}</p>
+          <ul class="mt-3 space-y-2 text-sm">{footerLinks.map(([n, h]) => <li><a class="text-slate-700 hover:text-violet-800 hover:underline" href={h}>{n}</a></li>)}</ul></nav>
+      </div>
+      <p class="border-t border-violet-50 px-4 py-5 text-center text-sm text-slate-600">&copy; {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+    </footer>
+    <script>
+      import { loadProgress } from '../lib/puzzle';
+      const el = document.getElementById('bb-score');
+      if (el) el.textContent = `${loadProgress().score} pts`;
+    </script>
+  </body>
+</html>

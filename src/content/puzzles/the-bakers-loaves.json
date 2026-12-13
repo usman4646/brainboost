@@ -1,0 +1,25 @@
+{
+  "publishedDate": "2026-12-05",
+  "featured": true,
+  "id": "bt-001",
+  "title": "The Baker’s Loaves",
+  "slug": "the-bakers-loaves",
+  "category": "brain-teasers",
+  "difficulty": "easy",
+  "seoTitle": "The Baker’s Loaves: Easy Brain Teaser with Answer",
+  "seoDescription": "A baker has 12 loaves, sells all but five, then bakes three more. How many loaves now? Read the wording carefully in this easy brain teaser.",
+  "intro": "Brain teasers often hide the real question in the wording. Slow down and translate each sentence into a number.",
+  "question": "A baker has 12 loaves of bread. She sells all but 5 of them, and then bakes 3 more. How many loaves does she have now?",
+  "options": [
+    "5",
+    "7",
+    "15",
+    "8"
+  ],
+  "answer": "8",
+  "hints": [
+    "“All but 5” describes how many are left, not how many were sold.",
+    "Work out how many loaves remain after the sale first, then add the new ones."
+  ],
+  "explanation": "Selling all but 5 loaves means 5 loaves are left over. Then she bakes 3 more, so 5 + 3 = 8. The tempting wrong answer is 7, which subtracts 5 from 12 and ignores that “all but 5” already tells you the remainder."
+}

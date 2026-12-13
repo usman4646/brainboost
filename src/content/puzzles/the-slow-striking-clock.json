@@ -1,0 +1,25 @@
+{
+  "publishedDate": "2026-12-06",
+  "featured": false,
+  "id": "bt-002",
+  "title": "The Slow Striking Clock",
+  "slug": "the-slow-striking-clock",
+  "category": "brain-teasers",
+  "difficulty": "medium",
+  "seoTitle": "The Slow Striking Clock: Medium Brain Teaser",
+  "seoDescription": "A clock takes six seconds to strike four. How long to strike seven? Learn why counting the gaps, not the strikes, gives the answer.",
+  "intro": "This teaser tests whether you count the right thing. The time passes between strikes, not during them.",
+  "question": "A clock takes 6 seconds to strike 4 o’clock, measured from the first strike to the last. How many seconds does it take to strike 7 o’clock at the same speed?",
+  "options": [
+    "10.5",
+    "12",
+    "14",
+    "9"
+  ],
+  "answer": "12",
+  "hints": [
+    "Sketch the strikes as dots on a line and look at the gaps between them.",
+    "Work out how long one gap lasts, then count the gaps for seven strikes."
+  ],
+  "explanation": "Four strikes have 3 gaps between them. Those 3 gaps take 6 seconds, so each gap lasts 2 seconds. Seven strikes have 6 gaps, so the time is 6 × 2 = 12 seconds. Answering 10.5 comes from scaling the number of strikes instead of the number of gaps."
+}

@@ -1,0 +1,25 @@
+{
+  "publishedDate": "2026-11-27",
+  "featured": true,
+  "id": "lg-002",
+  "title": "Three Pets, Three Friends",
+  "slug": "three-pets-three-friends",
+  "category": "logic",
+  "difficulty": "medium",
+  "seoTitle": "Three Pets, Three Friends: Medium Logic Puzzle",
+  "seoDescription": "Asha, Ben and Chitra each own a different pet. Use the clues and the process of elimination to work out who owns the parrot.",
+  "intro": "Elimination puzzles train you to combine facts rather than guess. Write the clues down in a small table if it helps.",
+  "question": "Asha, Ben and Chitra each own exactly one pet: a cat, a dog or a parrot, and no two own the same pet. Clue 1: Asha does not own the parrot. Clue 2: Ben owns neither the cat nor the parrot. Who owns the parrot?",
+  "options": [
+    "Asha",
+    "Ben",
+    "Chitra",
+    "It cannot be worked out"
+  ],
+  "answer": "Chitra",
+  "hints": [
+    "Start with the clue that rules out the most options. Ben has only one pet left that he can own.",
+    "Once Ben’s pet is fixed, remove it from the list and look at Asha."
+  ],
+  "explanation": "Ben owns neither the cat nor the parrot, so he must own the dog. That leaves the cat and the parrot for Asha and Chitra. Asha does not own the parrot, so Asha owns the cat and Chitra owns the parrot. Every clue is satisfied and there is no other arrangement that works."
+}

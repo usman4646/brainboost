@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+<Base title="Contact Us" description={`Contact ${site.name}: report a puzzle mistake, suggest a puzzle idea or ask a question.`} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'Contact' }]}>
+  <div class="prose-bb max-w-3xl">
+    <h1 class="text-4xl font-black text-violet-950">Contact us</h1>
+    <p>We read every message about puzzle mistakes, unclear wording or ideas for new puzzles. When you write, include the puzzle title or page address so we can find it quickly.</p>
+    {site.contactEmail
+      ? <p class="rounded-2xl bg-violet-50 p-5 text-lg">Email: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p>
+      : <p class="rounded-2xl bg-amber-50 p-5 text-amber-950 ring-1 ring-amber-300"><strong>Site owner:</strong> no contact email is set yet. Add yours as <code>contactEmail</code> in <code>src/config/site.ts</code> before launching. A working contact method is required for AdSense approval.</p>}
+  </div>
+</Base>

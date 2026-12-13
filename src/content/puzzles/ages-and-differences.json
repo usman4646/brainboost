@@ -1,0 +1,25 @@
+{
+  "publishedDate": "2026-12-07",
+  "featured": false,
+  "id": "bt-003",
+  "title": "Ages and Differences",
+  "slug": "ages-and-differences",
+  "category": "brain-teasers",
+  "difficulty": "hard",
+  "seoTitle": "Ages and Differences: Hard Age Brain Teaser",
+  "seoDescription": "Mira is 24 and twice as old as Dev was when she was Dev’s current age. Work out how old Dev is in this hard age puzzle with a clear solution.",
+  "intro": "Age puzzles are about differences. The gap between two people’s ages never changes, which is the key to this one.",
+  "question": "Mira is 24 years old. She is twice as old as Dev was at the time when Mira was as old as Dev is now. How old is Dev now?",
+  "options": [
+    "15",
+    "16",
+    "20",
+    "18"
+  ],
+  "answer": "18",
+  "hints": [
+    "Call Dev’s age now D. The age gap between Mira and Dev is 24 − D and never changes.",
+    "At the earlier time Mira was D, so Dev was D minus the gap. Mira’s current age is double that."
+  ],
+  "explanation": "Let Dev be D years old now, so the age gap is 24 − D. When Mira was D years old, that was 24 − D years ago, so Dev was D − (24 − D) = 2D − 24. Mira’s age now is twice that: 24 = 2(2D − 24), so 24 = 4D − 48 and D = 18. Check: the gap is 6; when Mira was 18, Dev was 12; and 24 is twice 12."
+}
